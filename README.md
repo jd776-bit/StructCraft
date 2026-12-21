@@ -1,0 +1,2 @@
+# StructCraft
+.mcworld -> .mcstructure
