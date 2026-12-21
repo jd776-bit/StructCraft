@@ -1,0 +1,6 @@
+{
+  "name": "StructCraft",
+  "description": "Extractor y visor 3D de estructuras .mcstructure desde mundos .mcworld de Minecraft Bedrock para Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
